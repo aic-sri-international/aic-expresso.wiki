@@ -44,7 +44,7 @@ _Note_: You will require a GitHub account, and a clean workspace, for these step
 * In the `Select Repository Source` dialog select `Clone URI`:<br>
   [[images/eigp_2_select_respository_source.png]] <br>
 * Hit the `Next >` button.
-* In the `Source Git Repository` dialog enter the URI `https://github.com/aic-sri-international/aic-util.git` 
+* In the `Source Git Repository` dialog enter the URI `https://github.com/aic-sri-international/aic-expresso.git` 
   for the project and your own GitHub `User:` name and `Password:`:<br>
   [[images/eigp_3_source_git_repository.png]] <br>
 * Hit the `Next >` button.
