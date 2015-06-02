@@ -23,19 +23,19 @@ _Note_: This connector is required to properly set up resource paths for ANTLR g
 * Select the `Maven->Discovery` configuration option:<br>
   [[images/epre_1_maven_discovery.png]] <br>
 * Click the `Open Catalog` button.
-* In the `Install me2 connectors` dial, select the `buildhelper` connector:<br>
+* In the `Install me2 connectors` dialog, select the `buildhelper` connector:<br>
   [[images/epre_2_install_buildhelper.png]] <br>
 * Click the `Finish` button.
 * In the `Install` dialog, click the `Next` button:
   [[images/epre_3_install_dialog.png]] <br>
-* Follow the sequence of `Install Details`, click `Next` button, `Revice License`, click `I accept terms of the license agreement`, and click the `Finish` button. 
+* Follow the sequence of `Install Details`, click `Next` button, `Review License`, click `I accept terms of the license agreement`, and click the `Finish` button. 
 * A dialog will then pop up with a security warning stating that the sotware to be insalled is unsigned. Click the `OK` button.
 * You will then be asked to restart Eclipse, click the `Yes` button.
 
 #### Setup aic-util
 Before setting up your `aic-expresso` workspace you should first [setup the AIC-Util workspace as aic-expresso is dependent upon it](https://github.com/aic-sri-international/aic-util/wiki/Getting-Started).
 
-###
+### Setup aic-expresso workspace
 _Note_: You will require a GitHub account, and a clean workspace, for these steps to work correctly.
 * Select the menu item `File->Import...`
 * In the Import `Select` dialog, select `Git->Projects from Git`:<br>
