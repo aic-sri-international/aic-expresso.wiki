@@ -32,4 +32,4 @@ To update the demo the following steps need to be performed:<br>
            * `[no]: yes`
     * Sign the Jar: 
         * `jarsigner -keystore c:/temp/aicexpresso.keystore aic-expresso-demo-app.jar aicexpresso`
-* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `yyyymmdd_latest_rewrite_demo_app`. Remove any old releases.       
+* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `<yyyymmdd>_latest_rewrite_demo_app`. Remove any old releases.       
