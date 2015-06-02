@@ -1,12 +1,12 @@
 ## Introduction
 Currently, there is a single Demo Application:<br>
 `com.sri.ai.grinder.demo.RewriteSystemDemoApp`<br>
-that can be deployed as a Java Web Stat Application. 
+that can be launched via an executable jar file. 
 
 ## Details
-To update the demo(s) the following steps need to be performed:<br>
-* From a clean aic-expresso workspace, run the command:<br>
-  `mvn package`
+To update the demo the following steps need to be performed:<br>
+* From a clean aic-expresso workspace, with no test failures, run the command:<br>
+  `mvn package -DskipTests=true -DskipUnitTests=true`
 * This will create a file named (in the `<workspace>/target` directory):<br>
   `aic-expresso-<Current Version>-jar-with-dependencies.jar`
 * Rename this file to:<br>
@@ -32,4 +32,4 @@ To update the demo(s) the following steps need to be performed:<br>
            * `[no]: yes`
     * Sign the Jar: 
         * `jarsigner -keystore c:/temp/aicexpresso.keystore aic-expresso-demo-app.jar aicexpresso`
-* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases), `Draft a new release` and include the signed jar as a binary. Tag the release ass `yyyymmdd_latestlatest_rewrite_demo_app`. Remove any old releases.       
+* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `yyyymmdd_latest_rewrite_demo_app`. Remove any old releases.       
