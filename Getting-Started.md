@@ -1,5 +1,5 @@
 # Getting Started
-Getting started using the AUC-Expresso project (for developers)
+Getting started using the AIC-Expresso project (for developers)
 
 ## Setting up your workspace
 You can check out from the project's GitHub repository directly. For this you will require a Git client, see the following for useful instructions:
