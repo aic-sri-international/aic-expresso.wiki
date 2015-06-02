@@ -1,4 +1,3 @@
-Welcome to the aic-expresso wiki!
 # Welcome to the aic-expresso wiki!
 * [[Introduction|Introduction]]
 * For Developers/Contributors
