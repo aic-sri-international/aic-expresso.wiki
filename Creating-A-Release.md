@@ -5,7 +5,7 @@
 1. Checkout the latest version of aic-expresso into a clean workspace.
 2. Ensure all tests pass and there are no compiler warnings.
 3. Ensure the version number in the pom.xml file is updated appropriately.
-4. Commit changes to GitHub.
+4. Commit and Push any changes to GitHub.
 
 ## Publish the Release
 1. Run the following command from your aic-expresso workspace directory:<br>
