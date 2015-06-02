@@ -5,6 +5,7 @@ that can be launched via an executable jar file.
 
 ## Details
 To update the demo the following steps need to be performed:<br>
+* Ensure the latest version of [aic-util](https://github.com/aic-sri-international/aic-util/wiki/Creating-A-Release) has been properly deployed/released before attempting to package up the demo.
 * From a clean aic-expresso workspace, with no test failures, run the command:<br>
   `mvn package -DskipTests=true -DskipUnitTests=true`
 * This will create a file named (in the `<workspace>/target` directory):<br>
