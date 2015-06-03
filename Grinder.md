@@ -1,6 +1,6 @@
 # Grinder
 
-Java programmers can use the expresso package to represent and construct expressions, and then use them any way they like, as any other type of Java objects. One possible way of using them is in a Rewriting System, in which expressions (and parts of expressions) are iteratively rewritten until no further rewriting is possible (not unlike the way people sometimes work out expressions in informal mathematics). The grinder pacakge provides support for this kind of use.
+Java programmers can use the expresso package to represent and construct expressions, and then use them any way they like, as any other type of Java objects. One possible way of using them is in a [Rewriting System](http://en.wikipedia.org/wiki/Rewriting), in which expressions (and parts of expressions) are iteratively rewritten until no further rewriting is possible (not unlike the way people sometimes work out expressions in informal mathematics). The grinder pacakge provides support for this kind of use.
 
 The way grinder operates is simple. A rewriter can be seen as a function mapping each expression into another, possibly itself (this latter case is interpreted as the rewriter "not applying" to that expression). Grinder takes one rewriter and one expression, and applies the rewriter to the expression, returning the result.
 
