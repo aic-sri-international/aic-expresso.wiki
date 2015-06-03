@@ -105,7 +105,7 @@ _Note_: The following options must be set before any [Trace](https://github.com/
 </table>
 
 ### Expresso
-
+The [Expresso Configuration](https://github.com/aic-sri-international/aic-expresso/blob/master/src/main/java/com/sri/ai/expresso/ExpressoConfiguration.java) options are as follows:
 <table style="width:100%">
    <tbody>
    <tr>
@@ -114,9 +114,39 @@ _Note_: The following options must be set before any [Trace](https://github.com/
        <td><b>Description</b></td>
    </tr>
    <tr>
-       <td></td>
-       <td></td>
-       <td></td>
+       <td>expresso.display.numeric.precision.for.symbols</td>
+       <td>9</td>
+       <td>The dot relative precision to which numeric Symbols should be displayed (e.g. toString() representation). The actual precision is calculated as max(length of integer portion, configured precision). This ensures no loss of precision in the presentation of the integer part of numeric Symbols.</td>
+   </tr>
+   <tr>
+       <td>expresso.display.scientific.greater.n.integer.places</td>
+       <td>40</td>
+       <td>A threshold for whether or not scientific notation should be used in the display of numeric symbols with a fractional part.</td>
+   </tr>
+   <tr>
+       <td>expresso.display.scientific.after.n.decimal.places</td>
+       <td>40</td>
+       <td>A threshold for whether or not scientific notation should be used in the display of numeric symbols with a fractional part.</td>
+   </tr>
+   <tr>
+       <td>expresso.use.global.symbol.table</td>
+       <td>true</td>
+       <td>Whether or not a global symbol table should be used.</td>
+   </tr>
+   <tr>
+       <td>expresso.global.symbol.table.maximum.size</td>
+       <td>No Maximum Size</td>
+       <td>The maximum size allowed for the global symbol table (defaults to no maximum, i.e. -1). Setting to 0 is the same as having no global symbol table.</td>
+   </tr>
+   <tr>
+       <td>expresso.global.symbol.table.cache.numerics</td>
+       <td>false</td>
+       <td>Whether or not numeric symbols should be cached in the global symbol table.</td>
+   </tr>
+   <tr>
+       <td>expresso.syntax.to.string.thread.cache.timeout</td>
+       <td>60</td>
+       <td>The amount of time, in seconds, that a cache for maintaining instances of syntax to string functions on a per-thread basis is to maintain its entries.</td>
    </tr>
    </tbody>
 </table>
