@@ -2,7 +2,7 @@
 * [[Introduction|Introduction]]
     * [[Expresso|Expresso]]
     * [[Grinder|Grinder]]
-* [[Configuration|Configuration]]
+* [[Configuration Options|Configuration Options]]
 * For Developers/Contributors
     * [[Getting Started|Getting Started]]
     * [[Coding Conventions|Coding Conventions]]
