@@ -69,10 +69,10 @@ _Note_: The following options must be set before any [Trace](https://github.com/
    <tr>
        <td>grinder.replace.variable.by.constant.it.is.bound.to</td>
        <td>true</td>
-       <td>Used by the Incomplete Linear Implied Certainty atomic rewriter (used in R_normalize) to determine if it should replace logical variables with the value it is bound to in a particular execution context (e.g. if X = ann then hello(X) else goodbye(), would change hello(X) to hello(ann)).</td>
+       <td>Used by the Incomplete Linear Implied Certainty atomic rewriter to determine if it should replace logical variables with the value it is bound to in a particular execution context (e.g. if X = ann then hello(X) else goodbye(), would change hello(X) to hello(ann)).</td>
    </tr>
    <tr>
-       <td>Used by the Incomplete Linear Implied Certainty atomic rewriter (used in R_normalize) to determine if it should replace logical variables with the value it is bound to in a particular execution context (e.g. if X = ann then hello(X) else goodbye(), would change hello(X) to hello(ann)).</td>
+       <td>grinder.rewrite.dead.ends.cache.maximum.size</td>
        <td>100</td>
        <td>The maximum size allowed for a rewrite dead ends cache. Used by Total Rewriter.</td>
    </tr>
