@@ -13,7 +13,7 @@ To update the demo the following steps need to be performed:<br>
 * Rename this file to:<br>
   `aic-expresso-demo-app.jar`
 * Signing the jar:
-    * Ensure you have access to the `aic-ppaml.keystore' file and associated password before running:
+    * Ensure you have access to the `aic-ppaml.keystore` file and associated password before running:
     * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore aic-expresso-demo-app.jar ppaml`
 * On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `<yyyymmdd>_latest_symbolic_shell_app`. 
 * Remove any old releases.       
