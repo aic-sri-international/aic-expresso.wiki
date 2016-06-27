@@ -1,8 +1,4 @@
 # AIC-Expresso
-* [[Introduction|Introduction]]
-    * [[Expresso|Expresso]]
-    * [[Grinder|Grinder]]
-* [[Configuration Options|Configuration Options]]
 * For Developers/Contributors
     * [[Getting Started|Getting Started]]
     * [[Coding Conventions|Coding Conventions]]
