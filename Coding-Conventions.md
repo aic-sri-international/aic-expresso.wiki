@@ -6,6 +6,20 @@ Most multi-programmer projects have coding standards to keep them uniform. So we
 
 * When introducing new functionality, re-organize the code as much as possible to re-use whatever old functionality overlaps with the new one, as opposed to duplicating functionality, or writing similar functionality. This takes more immediate time but improves the overall project by a lot.
 
+* Avoid nesting in method invocations by creating a local variable with a descriptive name for each step, instead of having complex method arguments. For example, this is hard to read:
+```java
+		return solve(
+				new EvaluatorStepSolver(expression, theory.getTopSimplifier()), 
+				context);
+```
+but this easier (even if longer):
+```java
+		MapBasedTopSimplifier simplifier = theory.getTopSimplifier();
+		EvaluatorStepSolver evaluatorStepSolver = new EvaluatorStepSolver(expression, simplifier);
+		Expression result = solve(evaluatorStepSolver, context);
+		return result;
+```
+
 * Do not hard-code class names in strings and comments, because they change and refactoring tools will usually fail to identify them. When referring to a class in a javadoc comment, always use the {@link ...} tag, and when adding a class name in a String, use:<br>
 
   ```java
