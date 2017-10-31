@@ -1,6 +1,6 @@
 ## Introduction
 Currently, there is a single Demo Application:<br>
-`com.sri.ai.grinder.sgdpll.application.SymbolicShell`<br>
+`com.sri.ai.grinder.sgdpllt.application.SymbolicShell`<br>
 that can be launched via an executable jar file.
 
 ## Details
