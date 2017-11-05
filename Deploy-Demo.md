@@ -21,5 +21,5 @@ To update the demo the following steps need to be performed:<br>
 * Signing the jar:
     * Ensure you have access to the `aic-ppaml.keystore` file and associated password before running:
     * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore expresso.jar ppaml`
-* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases), update the `latest_symbolic_shell_app` release to include the most recent version of the jar.    
+* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-expresso/releases) including `expresso.jar`.    
 * Update the `expresso.jar` on the `gh-pages` branch.
