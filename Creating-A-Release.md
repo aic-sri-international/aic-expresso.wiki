@@ -16,6 +16,7 @@
 5. [Deploy the demo](https://github.com/aic-sri-international/aic-expresso/wiki/Deploy-Demo).
 6. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-expresso's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-expresso.
 7. Commit changes to GitHub.
+8. Update the version number on "Latest Maven Information" snippet on the [main page](https://github.com/aic-sri-international/aic-expresso) (`README.md` file).
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)
