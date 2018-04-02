@@ -63,6 +63,23 @@ So far, the guidelines have been more conceptual. The remaining ones are more co
   }
   ```
 
+* Conjunctions (analogously, disjunctions) must have one conjunct per line to facilitate debugging
+(the debugger moves over a line at a time, so we can tell which condition fails):
+  ```java
+		boolean result = 
+				type != null 
+				&& type.isDiscrete() 
+				&& measureSetOfI.compareTo(sampleSizeN) <= 0;
+		return result;
+  ```
+
+* For punctuation and operators (commas, quotes, operators, etc), use the standard spacing (as used in regular text):
+```java
+a + b \\ instead of a+b
+f(a, b, c) \\ instead of f(a,b,c)
+System.out.println("This is the value " + value + "."); \\ instead of System.out.println("This is the value "+value+".");
+```
+
 * The code should produce no compiler warnings when committed to the repository. This way, when a programmer gets a warning, they know it is something that really needs to be attended to.
 
 * We use unit testing, so the code should be passing all tests when committed to the repository.
