@@ -6,7 +6,9 @@ Most multi-programmer projects have coding standards to keep them uniform. So we
 
 * Note that much of the code does not follow the above guideline, which came later. When possible, do refactor code to adhere to it. That is also a great way to understand code in more depth, and to find bugs.
 
-* the names of code elements should be very precise and descriptive of their properties and assumptions. The idea is that I can read a small method and understand what it does based on the names of the variables involved and the names of the sub-methods, without having to go look anywhere else. Assessing correctness of a code element should be a completely local affair.
+* A significant psychological barrier against the above guidelines is that code should not be committed just as soon as it is working. It must first be cleaned up to conform to the guidelines. This can be in itself a significant amount of work, so be prepared to put in that work.
+
+* The names of code elements should be very precise and descriptive of their properties and assumptions. The idea is that I can read a small method and understand what it does based on the names of the variables involved and the names of the sub-methods, without having to go look anywhere else. Assessing correctness of a code element should be a completely local affair.
 
 * Identifiers should have non-abbreviated names, even if that makes them long. The idea is that the reader knows what it means without having to look it up somewhere.
 
