@@ -80,6 +80,14 @@ f(a, b, c) \\ instead of f(a,b,c)
 System.out.println("This is the value " + value + "."); \\ instead of System.out.println("This is the value "+value+".");
 ```
 
+* Instead of boolean arguments, consider using enum types, because the meaning of a boolean argument is harder to understand, or at least add a comment indicating the meaning:
+
+```java
+function(true); // what is true?
+function(SUNNY); // using an enum is clear
+function(true /* sunny */); // also acceptable
+```
+
 * The code should produce no compiler warnings when committed to the repository. This way, when a programmer gets a warning, they know it is something that really needs to be attended to.
 
 * We use unit testing, so the code should be passing all tests when committed to the repository.
