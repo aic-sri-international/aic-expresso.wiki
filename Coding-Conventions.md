@@ -8,6 +8,48 @@ Most multi-programmer projects have coding standards to keep them uniform. So we
 
 * A significant psychological barrier against the above guidelines is that code should not be committed just as soon as it is working. It must first be cleaned up to conform to the guidelines. This can be in itself a significant amount of work, so be prepared to put in that work.
 
+* Use a variable to keep the returned value of a method (typically named `result`). This makes it easier to inspect this value while debugging:
+```java
+int result = function(a, b);
+return result;
+``` 
+instead of
+```java
+return function(a, b);
+``` 
+
+* Unless it is really inconvenient, use a single return statement per method. This makes it easy to add code that needs to be executed at the end of every execution of the code:
+```java
+int result;
+if (condition) {
+    result = 10;
+else {
+    result = 1;
+}
+System.out.println("Result is " + result);
+return result;
+``` 
+instead of
+if (condition) {
+    return 10;
+else {
+    return 1;
+}
+``` 
+
+* Break long expressions by creating appropriate local variables:
+```java
+LiveSet<Factor> unionOfSiblingsExcludedFactors = unionOfAllButTheOneAt(subsIncludedFactors, subIndex);
+LiveSet<Factor> excludedFactorsUnionSiblingsExcludedFactors = excludedFactors.union(unionOfSiblingsExcludedFactors);
+LiveSet<Factor> result = excludedFactorsUnionSiblingsExcludedFactors.union(getFactorsAtRoot());
+return result;
+```
+instead of
+```java
+LiveSet<Factor> result = excludedFactors.union(unionOfAllButTheOneAt(subsIncludedFactors, subIndex)).union(getFactorsAtRoot());
+return result;
+```
+
 * The names of code elements should be very precise and descriptive of their properties and assumptions. The idea is that I can read a small method and understand what it does based on the names of the variables involved and the names of the sub-methods, without having to go look anywhere else. Assessing correctness of a code element should be a completely local affair.
 
 * Identifiers should have non-abbreviated names, even if that makes them long. The idea is that the reader knows what it means without having to look it up somewhere.
@@ -88,12 +130,13 @@ function(SUNNY); // using an enum is clear
 function(true /* sunny */); // also acceptable
 ```
 
-* Break long lines around column 100, but do it in a way that is organized and not arbitrary:
+* Long lines should be rare if you break long expressions by introducing local variables.
+However, they still occur sometimes. Break them around column 100, but do it in a way that is organized and not arbitrary:
 ```java
-		ArrayList<RedirectingLiveSet<Factor>> subsIncludedFactors =
+ArrayList<RedirectingLiveSet<Factor>> subsIncludedFactors =
 				mapIntoArrayList(subsRoots, s -> makeInitialSubIncludedFactors(s));
 \\ instead of
-		ArrayList<RedirectingLiveSet<Factor>> subsIncludedFactors = mapIntoArrayList(subsRoots, s -> 
+ArrayList<RedirectingLiveSet<Factor>> subsIncludedFactors = mapIntoArrayList(subsRoots, s -> 
                                                         makeInitialSubIncludedFactors(s));
 ```
 
