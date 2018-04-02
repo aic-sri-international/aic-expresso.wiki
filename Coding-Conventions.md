@@ -6,6 +6,10 @@ Most multi-programmer projects have coding standards to keep them uniform. So we
 
 * the names of code elements should be very precise and descriptive of their properties and assumptions. The idea is that I can read a small method and understand what it does based on the names of the variables involved and the names of the sub-methods, without having to go look anywhere else. Assessing correctness of a code element should be a completely local affair.
 
+* Identifiers should have non-abbreviated names, even if that makes them long. The idea is that the reader knows what it means without having to look it up somewhere.
+
+* Most concepts should be interfaces; methods should have parameters of interface types, so they can be invoked even with future implementations of those interfaces. Usually there is a default implementation of an interface, which is prefixed by Default (for example, DefaultCacheMap for the interface CacheMap). If multiple implementations of an interface are likely to use the same code for some of their methods, an abstract implementation of the functionality is provided (for example, AbstractRefiner defines some common methods used by implementations of the Refiner interface).
+
 * Fix and clean code that you realize is messy, confusing, or ambiguous. If something is not obvious and obviously correct, it is a great candidate for cleaning up. This is particularly useful while you work on understanding what a piece of code does, because reorganizing it helps you understand it and leads to better code at the same time. If the re-organization is too time-consuming and the code is not broken, mark it with a // TODO tag and explain the issue with enough details that an outsider can understand what needs to be done. 
 
 * When introducing new functionality, re-organize the code as much as possible to re-use whatever old functionality overlaps with the new one, as opposed to duplicating functionality, or writing similar functionality. This takes more immediate time but improves the overall project by a lot. Ideally, there should be no duplication of code implementing the same concept or idea.
@@ -55,14 +59,10 @@ So far, the guidelines have been more conceptual. The remaining ones are more co
   }
   ```
 
-* Identifiers should have non-abbreviated names, even if that makes them long. The idea is that the reader knows what it means without having to look it up somewhere.
-
 * The code should produce no compiler warnings when committed to the repository. This way, when a programmer gets a warning, they know it is something that really needs to be attended to.
 
 * We use unit testing, so the code should be passing all tests when committed to the repository.
 
 * The `return` statement should not be on a method invocation. When this presents itself, we should create a local variable with the result, typically named `result`. This is particularly useful during debugging, allowing us to see the value about to be returned.
-
-* Most concepts should be interfaces; methods should have parameters of interface types, so they can be invoked even with future implementations of those interfaces. Usually there is a default implementation of an interface, which is prefixed by Default (for example, DefaultCacheMap for the interface CacheMap). If multiple implementations of an interface are likely to use the same code for some of their methods, an abstract implementation of the functionality is provided (for example, AbstractRefiner defines some common methods used by implementations of the Refiner interface).
 
 * Use `LinkedHashMap` and `LinkedHashSet` rather than `HashMap` and `HashSet` whenever possible, as the former makes code more predictable and stable, but use interfaces Map and Set when defining return types, as well as types of variables and parameters.
