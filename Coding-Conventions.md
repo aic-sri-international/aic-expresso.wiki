@@ -88,6 +88,15 @@ function(SUNNY); // using an enum is clear
 function(true /* sunny */); // also acceptable
 ```
 
+* Break long lines around column 100, but do it in a way that is organized and not arbitrary:
+```java
+		ArrayList<RedirectingLiveSet<Factor>> subsIncludedFactors =
+				mapIntoArrayList(subsRoots, s -> makeInitialSubIncludedFactors(s));
+\\ instead of
+		ArrayList<RedirectingLiveSet<Factor>> subsIncludedFactors = mapIntoArrayList(subsRoots, s -> 
+                                                        makeInitialSubIncludedFactors(s));
+```
+
 * The code should produce no compiler warnings when committed to the repository. This way, when a programmer gets a warning, they know it is something that really needs to be attended to.
 
 * We use unit testing, so the code should be passing all tests when committed to the repository.
