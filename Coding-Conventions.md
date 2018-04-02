@@ -1,12 +1,16 @@
 Most multi-programmer projects have coding standards to keep them uniform. So we ask you to please follow the project coding conventions below, as well as fix violations when you see them:<br>
 
-* The code should be clear, clean and intuitive enough that an outsider that does not know the project but does know the ideas behind it can understand it easily.
+* A lot of the coding conventions here agree or are inspired by the book "[Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)", by Robert C. Martin. We do not take all of his recommendations, but we do take the main spirit of the book, and his main recommendations.
 
-* Fix and clean code that you realize is messy, confusing, or ambiguous. If the re-organization is too time-consuming and the code is not broken, mark it with a // TODO tag and explain the issue with enough details that an outsider can understand it. 
+* The most important guideline is very extensive and we refer to the book for a clear and concrete explanation. However, the main idea is to keep code elements (methods and classes) as simple as possible. They should only express the top level of their functionality and leave all further details to some other element. This typically means methods with only a few lines that delegate to other methods. This does result in longer programs and more typing, but programs that explicitly encode the high-level structure of the program, as opposed to expressing lower-level structures and leaving the work of identifying the high-level structure to people reading the code, which is time-consuming and error-prone. Besides, having the high-level structure explicitly represented greatly improves debugging. It's easy to debug a three-line method that delegates to a few methods in order to identify which of the invoked sub-methods is misbehaving, and then go debug that sub-method, as opposed to debugging a method that includes a lot of lower-level details that would be otherwise encapsulated in sub-methods.
 
-* When introducing new functionality, re-organize the code as much as possible to re-use whatever old functionality overlaps with the new one, as opposed to duplicating functionality, or writing similar functionality. This takes more immediate time but improves the overall project by a lot.
+* the names of code elements should be very precise and descriptive of their properties and assumptions. The idea is that I can read a small method and understand what it does based on the names of the variables involved and the names of the sub-methods, without having to go look anywhere else. Assessing correctness of a code element should be a completely local affair.
 
-* Avoid excessive nesting in method invocations, by creating a local variable with a descriptive name for each step, instead of having complex method arguments.
+* Fix and clean code that you realize is messy, confusing, or ambiguous. If something is not obvious and obviously correct, it is a great candidate for cleaning up. This is particularly useful to do while you are working on understanding what a piece of code does, because reorganizing it will help you understand it and led to better code at the same time. If the re-organization is too time-consuming and the code is not broken, mark it with a // TODO tag and explain the issue with enough details that an outsider can understand what needs to be done. 
+
+* When introducing new functionality, re-organize the code as much as possible to re-use whatever old functionality overlaps with the new one, as opposed to duplicating functionality, or writing similar functionality. This takes more immediate time but improves the overall project by a lot. Ideally, there should be no duplication of code implementing the same concept or idea.
+
+So far, the guidelines have been more conceptual. The remaining ones are more concrete, and mostly about specific formatting.
 
 * Do not hard-code class names in strings and comments, because they change and refactoring tools will usually fail to identify them. When referring to a class in a javadoc comment, always use the {@link ...} tag, and when adding a class name in a String, use:<br>
 
@@ -56,8 +60,6 @@ Most multi-programmer projects have coding standards to keep them uniform. So we
 * The code should produce no compiler warnings when committed to the repository. This way, when a programmer gets a warning, they know it is something that really needs to be attended to.
 
 * We use unit testing, so the code should be passing all tests when committed to the repository.
-
-* There should not be much nesting in methods and method invocations. A method should ideally have a single loop at most. Arguments to methods should not be method invocations themselves; when that is needed, we can always create a local variable, which makes things less nested, with the added advantage of a name for that temporary result, which eases reading and debugging.
 
 * The `return` statement should not be on a method invocation. When this presents itself, we should create a local variable with the result, typically named `result`. This is particularly useful during debugging, allowing us to see the value about to be returned.
 
