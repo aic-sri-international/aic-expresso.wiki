@@ -30,6 +30,7 @@ System.out.println("Result is " + result);
 return result;
 ``` 
 instead of
+```java
 if (condition) {
     System.out.println("Result is 10");
     return 10;
